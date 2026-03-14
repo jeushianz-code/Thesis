@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['healthy', 'unhealthy']
+
+roboflow:
+  workspace: cacao-rfaeu
+  project: cacao-rvr0s
+  version: 5
+  license: Private
+  url: https://app.roboflow.com/cacao-rfaeu/cacao-rvr0s/5
